@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "devise": "EUR",
  "voyageurs": 2,
  "etapes": [
@@ -31,19 +31,19 @@
    "chk_out": "2027-05-08",
    "nuits": 3,
    "recommande": {
-    "hotel": "Hotel Universal Port",
-    "note10": 9.0,
-    "nuit": 83.0,
-    "total": 249.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Hotel+Universal+Port&checkin=2027-05-05&checkout=2027-05-08&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "hotel": "Hiyori Hotel Osaka Namba",
+    "note10": 8.8,
+    "nuit": 86.0,
+    "total": 258.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Hiyori+Hotel+Osaka+Namba&checkIn=2027-05-05&checkOut=2027-05-08&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
    "moins_cher": {
-    "hotel": "Hotel Universal Port",
-    "note10": 9.0,
-    "nuit": 83.0,
-    "total": 249.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Hotel+Universal+Port&checkin=2027-05-05&checkout=2027-05-08&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "hotel": "Liber Hotel Osaka",
+    "note10": 8.4,
+    "nuit": 69.0,
+    "total": 207.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Liber+Hotel+Osaka&checkIn=2027-05-05&checkOut=2027-05-08&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    }
   },
@@ -53,19 +53,19 @@
    "chk_out": "2027-05-11",
    "nuits": 3,
    "recommande": {
-    "hotel": "Hotel Vischio Kyoto by Granvia",
-    "note10": 8.8,
-    "nuit": 75.0,
-    "total": 225.0,
-    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Vischio+Kyoto+by+Granvia&checkIn=2027-05-08&checkOut=2027-05-11&adults=2&rooms=1&currencyCode=EUR",
+    "hotel": "Hotel Tou Nishinotoin Kyoto",
+    "note10": 9.4,
+    "nuit": 105.0,
+    "total": 315.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d21291794-Reviews-Hotel_Tou_Nishinotoin_Kyoto-Kyoto_Kyoto_Prefecture_Kinki.html",
     "km": null
    },
    "moins_cher": {
-    "hotel": "Sakura Terrace",
-    "note10": 8.6,
-    "nuit": 64.0,
-    "total": 192.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Sakura+Terrace&checkin=2027-05-08&checkout=2027-05-11&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "hotel": "Miyako City Kintetsu Kyoto Station",
+    "note10": 8.2,
+    "nuit": 76.0,
+    "total": 228.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d2222819-Reviews-Miyako_City_Kintetsu_Kyoto_Station-Kyoto_Kyoto_Prefecture_Kinki.html",
     "km": null
    }
   },
@@ -75,11 +75,11 @@
    "chk_out": "2027-05-15",
    "nuits": 4,
    "recommande": {
-    "hotel": "Tobu Hotel Levant Tokyo",
-    "note10": 8.4,
-    "nuit": 128.0,
-    "total": 512.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g1066459-d1083549-Reviews-Tobu_Hotel_Levant_Tokyo-Sumida_Tokyo_Tokyo_Prefecture_Kanto.html",
+    "hotel": "Tokyo Dome Hotel",
+    "note10": 8.2,
+    "nuit": 119.0,
+    "total": 476.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Tokyo+Dome+Hotel&checkIn=2027-05-11&checkOut=2027-05-15&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
    "moins_cher": {
@@ -116,8 +116,8 @@
  ],
  "trajets": 396.99,
  "complet": true,
- "total_recommande": 1524.99,
- "total_moins_cher": 1309.99,
+ "total_recommande": 1587.99,
+ "total_moins_cher": 1303.99,
  "vol": {
   "recherche": "Japon mai 2027",
   "arrivee": "NRT",
@@ -126,5 +126,5 @@
   "jour_retour": "2027-05-16",
   "prix_personne": 831.0
  },
- "total_avec_vols": 2971.99
+ "total_avec_vols": 2965.99
 }
