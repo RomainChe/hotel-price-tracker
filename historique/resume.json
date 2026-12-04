@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "devise": "EUR",
  "voyageurs": 2,
  "etapes": [
@@ -31,19 +31,19 @@
    "chk_out": "2027-06-11",
    "nuits": 4,
    "recommande": {
-    "hotel": "Hotel Brighton City Osaka Kitahama",
-    "note10": 8.6,
-    "nuit": 61.0,
-    "total": 244.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Hotel+Brighton+City+Osaka+Kitahama&checkin=2027-06-07&checkout=2027-06-11&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "hotel": "Hotel Universal Port",
+    "note10": 9.0,
+    "nuit": 95.0,
+    "total": 380.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Universal+Port&checkIn=2027-06-07&checkOut=2027-06-11&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
    "moins_cher": {
-    "hotel": "Hotel Brighton City Osaka Kitahama",
-    "note10": 8.6,
-    "nuit": 61.0,
-    "total": 244.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Hotel+Brighton+City+Osaka+Kitahama&checkin=2027-06-07&checkout=2027-06-11&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "hotel": "The Lively Osaka Honmachi",
+    "note10": 9.0,
+    "nuit": 71.0,
+    "total": 284.0,
+    "lien": "https://www.agoda.com/search?textToSearch=The+Lively+Osaka+Honmachi&checkIn=2027-06-07&checkOut=2027-06-11&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    }
   },
@@ -61,11 +61,11 @@
     "km": null
    },
    "moins_cher": {
-    "hotel": "Hotel Vischio Kyoto by Granvia",
-    "note10": 8.8,
-    "nuit": 69.0,
-    "total": 207.0,
-    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Vischio+Kyoto+by+Granvia&checkIn=2027-06-11&checkOut=2027-06-14&adults=2&rooms=1&currencyCode=EUR",
+    "hotel": "Miyako City Kintetsu Kyoto Station",
+    "note10": 8.2,
+    "nuit": 72.0,
+    "total": 216.0,
+    "lien": "https://www.booking.com/searchresults.html?ss=Miyako+City+Kintetsu+Kyoto+Station&checkin=2027-06-11&checkout=2027-06-14&group_adults=2&no_rooms=1&selected_currency=EUR",
     "km": null
    }
   },
@@ -75,19 +75,19 @@
    "chk_out": "2027-06-18",
    "nuits": 4,
    "recommande": {
-    "hotel": "Hotel Sunroute Plaza Shinjuku",
-    "note10": 8.6,
-    "nuit": 110.0,
-    "total": 440.0,
-    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Sunroute+Plaza+Shinjuku&checkIn=2027-06-14&checkOut=2027-06-18&adults=2&rooms=1&currencyCode=EUR",
+    "hotel": "Park Hotel Tokyo",
+    "note10": 8.8,
+    "nuit": 150.0,
+    "total": 600.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Park+Hotel+Tokyo&checkIn=2027-06-14&checkOut=2027-06-18&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
    "moins_cher": {
-    "hotel": "Mitsui Garden Hotel Gotanda",
-    "note10": 8.6,
-    "nuit": 88.0,
-    "total": 352.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g1066854-d13312508-Reviews-Mitsui_Garden_Hotel_Gotanda-Shinagawa_Tokyo_Tokyo_Prefecture_Kanto.html",
+    "hotel": "Hotel Villa Fontaine Grand Tokyo-Shiodome",
+    "note10": 8.0,
+    "nuit": 116.0,
+    "total": 464.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g1066451-d609500-Reviews-Hotel_Villa_Fontaine_Grand_Tokyo_Shiodome-Minato_Tokyo_Tokyo_Prefecture_Kanto.html",
     "km": null
    }
   },
@@ -99,16 +99,16 @@
    "recommande": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 64.0,
-    "total": 64.0,
+    "nuit": 65.0,
+    "total": 65.0,
     "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d1484780-Reviews-Richmond_Hotel_Narita-Narita_Chiba_Prefecture_Kanto.html",
     "km": 6.788147781289532
    },
    "moins_cher": {
     "hotel": "Hotel Nikko Narita",
     "note10": 8.2,
-    "nuit": 55.0,
-    "total": 55.0,
+    "nuit": 56.0,
+    "total": 56.0,
     "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d307188-Reviews-Hotel_Nikko_Narita-Narita_Chiba_Prefecture_Kanto.html",
     "km": 1.8063403051013733
    }
@@ -116,8 +116,8 @@
  ],
  "trajets": 396.99,
  "complet": true,
- "total_recommande": 1436.99,
- "total_moins_cher": 1305.99,
+ "total_recommande": 1733.99,
+ "total_moins_cher": 1467.99,
  "vol": {
   "recherche": "Japon flexible avril-juin 2027",
   "arrivee": "NRT",
@@ -126,5 +126,5 @@
   "jour_retour": "2027-06-19",
   "prix_personne": 713.0
  },
- "total_avec_vols": 2731.99
+ "total_avec_vols": 2893.99
 }
