@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "devise": "EUR",
  "voyageurs": 2,
  "etapes": [
@@ -13,7 +13,7 @@
     "note10": 8.6,
     "nuit": 52.0,
     "total": 52.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d1484780-Reviews-Richmond_Hotel_Narita-Narita_Chiba_Prefecture_Kanto.html",
+    "lien": "https://www.agoda.com/search?textToSearch=Richmond+Hotel+Narita&checkIn=2027-06-06&checkOut=2027-06-07&adults=2&rooms=1&currencyCode=EUR",
     "km": 6.788147781289532
    },
    "moins_cher": {
@@ -33,17 +33,17 @@
    "recommande": {
     "hotel": "The Lively Osaka Honmachi",
     "note10": 9.0,
-    "nuit": 76.0,
-    "total": 304.0,
+    "nuit": 82.0,
+    "total": 328.0,
     "lien": "https://www.agoda.com/search?textToSearch=The+Lively+Osaka+Honmachi&checkIn=2027-06-07&checkOut=2027-06-11&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
    "moins_cher": {
-    "hotel": "ART HOTEL Osaka Bay Tower",
-    "note10": 8.0,
-    "nuit": 60.0,
-    "total": 240.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298566-d13778849-Reviews-ART_HOTEL_Osaka_Bay_Tower-Osaka_Osaka_Prefecture_Kinki.html",
+    "hotel": "The Lively Osaka Honmachi",
+    "note10": 9.0,
+    "nuit": 82.0,
+    "total": 328.0,
+    "lien": "https://www.agoda.com/search?textToSearch=The+Lively+Osaka+Honmachi&checkIn=2027-06-07&checkOut=2027-06-11&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    }
   },
@@ -55,9 +55,9 @@
    "recommande": {
     "hotel": "Hotel Tou Nishinotoin Kyoto",
     "note10": 9.4,
-    "nuit": 82.0,
-    "total": 246.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d21291794-Reviews-Hotel_Tou_Nishinotoin_Kyoto-Kyoto_Kyoto_Prefecture_Kinki.html",
+    "nuit": 85.0,
+    "total": 255.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Tou+Nishinotoin+Kyoto&checkIn=2027-06-11&checkOut=2027-06-14&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
    "moins_cher": {
@@ -83,11 +83,11 @@
     "km": null
    },
    "moins_cher": {
-    "hotel": "Hotel Metropolitan Tokyo Ikebukuro",
-    "note10": 8.2,
+    "hotel": "Hotel Villa Fontaine Grand Haneda Airport",
+    "note10": 8.0,
     "nuit": 105.0,
     "total": 420.0,
-    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Metropolitan+Tokyo+Ikebukuro&checkIn=2027-06-14&checkOut=2027-06-18&adults=2&rooms=1&currencyCode=EUR",
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g1066454-d20063612-Reviews-Hotel_Villa_Fontaine_Grand_Haneda_Airport-Ota_Tokyo_Tokyo_Prefecture_Kanto.html",
     "km": null
    }
   },
@@ -99,9 +99,9 @@
    "recommande": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 64.0,
-    "total": 64.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d1484780-Reviews-Richmond_Hotel_Narita-Narita_Chiba_Prefecture_Kanto.html",
+    "nuit": 65.0,
+    "total": 65.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Richmond+Hotel+Narita&checkIn=2027-06-18&checkOut=2027-06-19&adults=2&rooms=1&currencyCode=EUR",
     "km": 6.788147781289532
    },
    "moins_cher": {
@@ -116,8 +116,8 @@
  ],
  "trajets": 396.99,
  "complet": true,
- "total_recommande": 1518.99,
- "total_moins_cher": 1364.99,
+ "total_recommande": 1552.99,
+ "total_moins_cher": 1452.99,
  "vol": {
   "recherche": "Japon flexible avril-juin 2027",
   "arrivee": "NRT",
@@ -126,5 +126,5 @@
   "jour_retour": "2027-06-19",
   "prix_personne": 730.0
  },
- "total_avec_vols": 2824.99
+ "total_avec_vols": 2912.99
 }
