@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "devise": "EUR",
  "voyageurs": 2,
  "etapes": [
@@ -11,16 +11,16 @@
    "recommande": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 52.0,
-    "total": 52.0,
+    "nuit": 50.0,
+    "total": 50.0,
     "lien": "https://www.agoda.com/search?textToSearch=Richmond+Hotel+Narita&checkIn=2027-06-06&checkOut=2027-06-07&adults=2&rooms=1&currencyCode=EUR",
     "km": 6.788147781289532
    },
    "moins_cher": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 52.0,
-    "total": 52.0,
+    "nuit": 50.0,
+    "total": 50.0,
     "lien": "https://www.agoda.com/search?textToSearch=Richmond+Hotel+Narita&checkIn=2027-06-06&checkOut=2027-06-07&adults=2&rooms=1&currencyCode=EUR",
     "km": 6.788147781289532
    }
@@ -33,17 +33,17 @@
    "recommande": {
     "hotel": "The Lively Osaka Honmachi",
     "note10": 9.0,
-    "nuit": 82.0,
-    "total": 328.0,
+    "nuit": 83.0,
+    "total": 332.0,
     "lien": "https://www.agoda.com/search?textToSearch=The+Lively+Osaka+Honmachi&checkIn=2027-06-07&checkOut=2027-06-11&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
    "moins_cher": {
-    "hotel": "ART HOTEL Osaka Bay Tower",
-    "note10": 8.0,
-    "nuit": 60.0,
-    "total": 240.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298566-d13778849-Reviews-ART_HOTEL_Osaka_Bay_Tower-Osaka_Osaka_Prefecture_Kinki.html",
+    "hotel": "Liber Hotel Osaka",
+    "note10": 8.4,
+    "nuit": 71.0,
+    "total": 284.0,
+    "lien": "https://www.booking.com/searchresults.html?ss=Liber+Hotel+Osaka&checkin=2027-06-07&checkout=2027-06-11&group_adults=2&no_rooms=1&selected_currency=EUR",
     "km": null
    }
   },
@@ -53,18 +53,18 @@
    "chk_out": "2027-06-14",
    "nuits": 3,
    "recommande": {
-    "hotel": "Park Hotel Kyoto Oike",
-    "note10": 9.6,
-    "nuit": 75.0,
-    "total": 225.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d23101005-Reviews-Park_Hotel_Kyoto_Oike-Kyoto_Kyoto_Prefecture_Kinki.html",
+    "hotel": "Hotel Tou Nishinotoin Kyoto",
+    "note10": 9.4,
+    "nuit": 85.0,
+    "total": 255.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d21291794-Reviews-Hotel_Tou_Nishinotoin_Kyoto-Kyoto_Kyoto_Prefecture_Kinki.html",
     "km": null
    },
    "moins_cher": {
     "hotel": "Miyako City Kintetsu Kyoto Station",
     "note10": 8.2,
-    "nuit": 67.0,
-    "total": 201.0,
+    "nuit": 63.0,
+    "total": 189.0,
     "lien": "https://www.agoda.com/search?textToSearch=Miyako+City+Kintetsu+Kyoto+Station&checkIn=2027-06-11&checkOut=2027-06-14&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    }
@@ -77,17 +77,17 @@
    "recommande": {
     "hotel": "Hotel Sunroute Plaza Shinjuku",
     "note10": 8.6,
-    "nuit": 114.0,
-    "total": 456.0,
+    "nuit": 111.0,
+    "total": 444.0,
     "lien": "https://www.agoda.com/search?textToSearch=Hotel+Sunroute+Plaza+Shinjuku&checkIn=2027-06-14&checkOut=2027-06-18&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
    "moins_cher": {
-    "hotel": "Hotel Metropolitan Tokyo Ikebukuro",
-    "note10": 8.2,
-    "nuit": 104.0,
-    "total": 416.0,
-    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Metropolitan+Tokyo+Ikebukuro&checkIn=2027-06-14&checkOut=2027-06-18&adults=2&rooms=1&currencyCode=EUR",
+    "hotel": "Hotel Villa Fontaine Grand Haneda Airport",
+    "note10": 8.0,
+    "nuit": 107.0,
+    "total": 428.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Villa+Fontaine+Grand+Haneda+Airport&checkIn=2027-06-14&checkOut=2027-06-18&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    }
   },
@@ -116,8 +116,8 @@
  ],
  "trajets": 396.99,
  "complet": true,
- "total_recommande": 1521.99,
- "total_moins_cher": 1364.99,
+ "total_recommande": 1541.99,
+ "total_moins_cher": 1406.99,
  "vol": {
   "recherche": "Japon flexible avril-juin 2027",
   "arrivee": "NRT",
@@ -126,5 +126,5 @@
   "jour_retour": "2027-06-19",
   "prix_personne": 686.0
  },
- "total_avec_vols": 2736.99
+ "total_avec_vols": 2778.99
 }
