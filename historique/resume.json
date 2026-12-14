@@ -1,130 +1,130 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "devise": "EUR",
  "voyageurs": 2,
  "etapes": [
   {
    "ville": "nrt",
-   "chk_in": "2027-05-04",
-   "chk_out": "2027-05-05",
+   "chk_in": "2027-04-30",
+   "chk_out": "2027-05-01",
    "nuits": 1,
    "recommande": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 74.0,
-    "total": 74.0,
-    "lien": "https://www.agoda.com/search?textToSearch=Richmond+Hotel+Narita&checkIn=2027-05-04&checkOut=2027-05-05&adults=2&rooms=1&currencyCode=EUR",
+    "nuit": 50.0,
+    "total": 50.0,
+    "lien": "https://www.booking.com/searchresults.html?ss=Richmond+Hotel+Narita&checkin=2027-04-30&checkout=2027-05-01&group_adults=2&no_rooms=1&selected_currency=EUR",
     "km": 6.788147781289532
    },
    "moins_cher": {
-    "hotel": "Hotel Nikko Narita",
-    "note10": 8.2,
-    "nuit": 68.0,
-    "total": 68.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Hotel+Nikko+Narita&checkin=2027-05-04&checkout=2027-05-05&group_adults=2&no_rooms=1&selected_currency=EUR",
-    "km": 1.8063403051013733
+    "hotel": "Richmond Hotel Narita",
+    "note10": 8.6,
+    "nuit": 50.0,
+    "total": 50.0,
+    "lien": "https://www.booking.com/searchresults.html?ss=Richmond+Hotel+Narita&checkin=2027-04-30&checkout=2027-05-01&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "km": 6.788147781289532
    }
   },
   {
    "ville": "osaka",
-   "chk_in": "2027-05-05",
-   "chk_out": "2027-05-08",
-   "nuits": 3,
+   "chk_in": "2027-05-01",
+   "chk_out": "2027-05-05",
+   "nuits": 4,
    "recommande": {
-    "hotel": "The OneFive Osaka Namba-Kuromon",
-    "note10": 8.8,
-    "nuit": 74.0,
-    "total": 222.0,
-    "lien": "https://www.agoda.com/search?textToSearch=The+OneFive+Osaka+Namba-Kuromon&checkIn=2027-05-05&checkOut=2027-05-08&adults=2&rooms=1&currencyCode=EUR",
+    "hotel": "The Lively Osaka Honmachi",
+    "note10": 9.0,
+    "nuit": 95.0,
+    "total": 380.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g14127623-d17577303-Reviews-The_Lively_Osaka_Honmachi-Chuo_Osaka_Osaka_Prefecture_Kinki.html",
     "km": null
    },
    "moins_cher": {
-    "hotel": "Hotel Brighton City Osaka Kitahama",
-    "note10": 8.6,
-    "nuit": 58.0,
-    "total": 174.0,
-    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Brighton+City+Osaka+Kitahama&checkIn=2027-05-05&checkOut=2027-05-08&adults=2&rooms=1&currencyCode=EUR",
+    "hotel": "The Lively Osaka Honmachi",
+    "note10": 9.0,
+    "nuit": 95.0,
+    "total": 380.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g14127623-d17577303-Reviews-The_Lively_Osaka_Honmachi-Chuo_Osaka_Osaka_Prefecture_Kinki.html",
     "km": null
    }
   },
   {
    "ville": "kyoto",
-   "chk_in": "2027-05-08",
-   "chk_out": "2027-05-11",
+   "chk_in": "2027-05-05",
+   "chk_out": "2027-05-08",
    "nuits": 3,
    "recommande": {
     "hotel": "Hotel Tou Nishinotoin Kyoto",
     "note10": 9.4,
-    "nuit": 111.0,
-    "total": 333.0,
+    "nuit": 77.0,
+    "total": 231.0,
     "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d21291794-Reviews-Hotel_Tou_Nishinotoin_Kyoto-Kyoto_Kyoto_Prefecture_Kinki.html",
     "km": null
    },
    "moins_cher": {
     "hotel": "Miyako City Kintetsu Kyoto Station",
     "note10": 8.2,
-    "nuit": 77.0,
-    "total": 231.0,
+    "nuit": 56.0,
+    "total": 168.0,
     "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d2222819-Reviews-Miyako_City_Kintetsu_Kyoto_Station-Kyoto_Kyoto_Prefecture_Kinki.html",
     "km": null
    }
   },
   {
    "ville": "tokyo",
-   "chk_in": "2027-05-11",
-   "chk_out": "2027-05-15",
+   "chk_in": "2027-05-08",
+   "chk_out": "2027-05-12",
    "nuits": 4,
    "recommande": {
-    "hotel": "Hotel Sunroute Plaza Shinjuku",
-    "note10": 8.6,
-    "nuit": 141.0,
-    "total": 564.0,
-    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Sunroute+Plaza+Shinjuku&checkIn=2027-05-11&checkOut=2027-05-15&adults=2&rooms=1&currencyCode=EUR",
+    "hotel": "Hotel Sardonyx Ueno",
+    "note10": 8.2,
+    "nuit": 95.0,
+    "total": 380.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Sardonyx+Ueno&checkIn=2027-05-08&checkOut=2027-05-12&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
    "moins_cher": {
-    "hotel": "Hotel Villa Fontaine Grand Haneda Airport",
-    "note10": 8.0,
-    "nuit": 98.0,
-    "total": 392.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g1066454-d20063612-Reviews-Hotel_Villa_Fontaine_Grand_Haneda_Airport-Ota_Tokyo_Tokyo_Prefecture_Kanto.html",
+    "hotel": "Hotel Sardonyx Ueno",
+    "note10": 8.2,
+    "nuit": 95.0,
+    "total": 380.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Sardonyx+Ueno&checkIn=2027-05-08&checkOut=2027-05-12&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    }
   },
   {
    "ville": "nrt",
-   "chk_in": "2027-05-15",
-   "chk_out": "2027-05-16",
+   "chk_in": "2027-05-12",
+   "chk_out": "2027-05-13",
    "nuits": 1,
    "recommande": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 75.0,
-    "total": 75.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Richmond+Hotel+Narita&checkin=2027-05-15&checkout=2027-05-16&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "nuit": 43.0,
+    "total": 43.0,
+    "lien": "https://www.booking.com/searchresults.html?ss=Richmond+Hotel+Narita&checkin=2027-05-12&checkout=2027-05-13&group_adults=2&no_rooms=1&selected_currency=EUR",
     "km": 6.788147781289532
    },
    "moins_cher": {
-    "hotel": "Hotel Nikko Narita",
-    "note10": 8.2,
-    "nuit": 64.0,
-    "total": 64.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Hotel+Nikko+Narita&checkin=2027-05-15&checkout=2027-05-16&group_adults=2&no_rooms=1&selected_currency=EUR",
-    "km": 1.8063403051013733
+    "hotel": "Richmond Hotel Narita",
+    "note10": 8.6,
+    "nuit": 43.0,
+    "total": 43.0,
+    "lien": "https://www.booking.com/searchresults.html?ss=Richmond+Hotel+Narita&checkin=2027-05-12&checkout=2027-05-13&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "km": 6.788147781289532
    }
   }
  ],
  "trajets": 396.99,
  "complet": true,
- "total_recommande": 1664.99,
- "total_moins_cher": 1325.99,
+ "total_recommande": 1480.99,
+ "total_moins_cher": 1417.99,
  "vol": {
-  "recherche": "Japon mai 2027",
+  "recherche": "Japon flexible avril-juin 2027",
   "arrivee": "NRT",
   "depart": "NRT",
-  "jour_aller": "2027-05-03",
-  "jour_retour": "2027-05-16",
-  "prix_personne": 831.0
+  "jour_aller": "2027-04-29",
+  "jour_retour": "2027-05-13",
+  "prix_personne": 758.0
  },
- "total_avec_vols": 2987.99
+ "total_avec_vols": 2933.99
 }
