@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "devise": "EUR",
  "voyageurs": 2,
  "etapes": [
@@ -11,17 +11,17 @@
    "recommande": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 50.0,
-    "total": 50.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Richmond+Hotel+Narita&checkin=2027-04-30&checkout=2027-05-01&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "nuit": 62.0,
+    "total": 62.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d1484780-Reviews-Richmond_Hotel_Narita-Narita_Chiba_Prefecture_Kanto.html",
     "km": 6.788147781289532
    },
    "moins_cher": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 50.0,
-    "total": 50.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Richmond+Hotel+Narita&checkin=2027-04-30&checkout=2027-05-01&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "nuit": 62.0,
+    "total": 62.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d1484780-Reviews-Richmond_Hotel_Narita-Narita_Chiba_Prefecture_Kanto.html",
     "km": 6.788147781289532
    }
   },
@@ -55,8 +55,8 @@
    "recommande": {
     "hotel": "Hotel Tou Nishinotoin Kyoto",
     "note10": 9.4,
-    "nuit": 77.0,
-    "total": 231.0,
+    "nuit": 74.0,
+    "total": 222.0,
     "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d21291794-Reviews-Hotel_Tou_Nishinotoin_Kyoto-Kyoto_Kyoto_Prefecture_Kinki.html",
     "km": null
    },
@@ -75,19 +75,19 @@
    "chk_out": "2027-05-12",
    "nuits": 4,
    "recommande": {
-    "hotel": "Hotel Sardonyx Ueno",
-    "note10": 8.2,
-    "nuit": 95.0,
-    "total": 380.0,
-    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Sardonyx+Ueno&checkIn=2027-05-08&checkOut=2027-05-12&adults=2&rooms=1&currencyCode=EUR",
+    "hotel": "Hotel Sunroute Plaza Shinjuku",
+    "note10": 8.6,
+    "nuit": 144.0,
+    "total": 576.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Sunroute+Plaza+Shinjuku&checkIn=2027-05-08&checkOut=2027-05-12&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
    "moins_cher": {
-    "hotel": "Hotel Sardonyx Ueno",
-    "note10": 8.2,
-    "nuit": 95.0,
-    "total": 380.0,
-    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Sardonyx+Ueno&checkIn=2027-05-08&checkOut=2027-05-12&adults=2&rooms=1&currencyCode=EUR",
+    "hotel": "Hotel Villa Fontaine Grand Haneda Airport",
+    "note10": 8.0,
+    "nuit": 99.0,
+    "total": 396.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g1066454-d20063612-Reviews-Hotel_Villa_Fontaine_Grand_Haneda_Airport-Ota_Tokyo_Tokyo_Prefecture_Kanto.html",
     "km": null
    }
   },
@@ -99,25 +99,25 @@
    "recommande": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 43.0,
-    "total": 43.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Richmond+Hotel+Narita&checkin=2027-05-12&checkout=2027-05-13&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "nuit": 53.0,
+    "total": 53.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d1484780-Reviews-Richmond_Hotel_Narita-Narita_Chiba_Prefecture_Kanto.html",
     "km": 6.788147781289532
    },
    "moins_cher": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 43.0,
-    "total": 43.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Richmond+Hotel+Narita&checkin=2027-05-12&checkout=2027-05-13&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "nuit": 53.0,
+    "total": 53.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d1484780-Reviews-Richmond_Hotel_Narita-Narita_Chiba_Prefecture_Kanto.html",
     "km": 6.788147781289532
    }
   }
  ],
  "trajets": 396.99,
  "complet": true,
- "total_recommande": 1480.99,
- "total_moins_cher": 1417.99,
+ "total_recommande": 1689.99,
+ "total_moins_cher": 1455.99,
  "vol": {
   "recherche": "Japon flexible avril-juin 2027",
   "arrivee": "NRT",
@@ -126,5 +126,5 @@
   "jour_retour": "2027-05-13",
   "prix_personne": 758.0
  },
- "total_avec_vols": 2933.99
+ "total_avec_vols": 2971.99
 }
