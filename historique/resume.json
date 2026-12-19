@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "devise": "EUR",
  "voyageurs": 2,
  "etapes": [
@@ -11,9 +11,9 @@
    "recommande": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 73.0,
-    "total": 73.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d1484780-Reviews-Richmond_Hotel_Narita-Narita_Chiba_Prefecture_Kanto.html",
+    "nuit": 70.0,
+    "total": 70.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Richmond+Hotel+Narita&checkIn=2027-05-04&checkOut=2027-05-05&adults=2&rooms=1&currencyCode=EUR",
     "km": 6.788147781289532
    },
    "moins_cher": {
@@ -31,11 +31,11 @@
    "chk_out": "2027-05-08",
    "nuits": 3,
    "recommande": {
-    "hotel": "Liber Hotel Osaka",
-    "note10": 8.4,
-    "nuit": 73.0,
-    "total": 219.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Liber+Hotel+Osaka&checkin=2027-05-05&checkout=2027-05-08&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "hotel": "Hotel Nikko Osaka",
+    "note10": 8.2,
+    "nuit": 62.0,
+    "total": 186.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Nikko+Osaka&checkIn=2027-05-05&checkOut=2027-05-08&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
    "moins_cher": {
@@ -53,19 +53,19 @@
    "chk_out": "2027-05-11",
    "nuits": 3,
    "recommande": {
-    "hotel": "Green Rich Hotel Kyoto Eki Minami",
-    "note10": 8.0,
-    "nuit": 39.0,
-    "total": 117.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d6553040-Reviews-Green_Rich_Hotel_Kyoto_Eki_Minami-Kyoto_Kyoto_Prefecture_Kinki.html",
+    "hotel": "Hotel Tou Nishinotoin Kyoto",
+    "note10": 9.4,
+    "nuit": 108.0,
+    "total": 324.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d21291794-Reviews-Hotel_Tou_Nishinotoin_Kyoto-Kyoto_Kyoto_Prefecture_Kinki.html",
     "km": null
    },
    "moins_cher": {
-    "hotel": "Green Rich Hotel Kyoto Eki Minami",
-    "note10": 8.0,
-    "nuit": 39.0,
-    "total": 117.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d6553040-Reviews-Green_Rich_Hotel_Kyoto_Eki_Minami-Kyoto_Kyoto_Prefecture_Kinki.html",
+    "hotel": "Miyako City Kintetsu Kyoto Station",
+    "note10": 8.2,
+    "nuit": 81.0,
+    "total": 243.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d2222819-Reviews-Miyako_City_Kintetsu_Kyoto_Station-Kyoto_Kyoto_Prefecture_Kinki.html",
     "km": null
    }
   },
@@ -75,18 +75,18 @@
    "chk_out": "2027-05-15",
    "nuits": 4,
    "recommande": {
-    "hotel": "Hotel Metropolitan Tokyo Ikebukuro",
-    "note10": 8.2,
-    "nuit": 133.0,
-    "total": 532.0,
-    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Metropolitan+Tokyo+Ikebukuro&checkIn=2027-05-11&checkOut=2027-05-15&adults=2&rooms=1&currencyCode=EUR",
+    "hotel": "Dormy Inn Ueno Okachimachi",
+    "note10": 8.8,
+    "nuit": 147.0,
+    "total": 588.0,
+    "lien": "https://www.booking.com/searchresults.html?ss=Dormy+Inn+Ueno+Okachimachi&checkin=2027-05-11&checkout=2027-05-15&group_adults=2&no_rooms=1&selected_currency=EUR",
     "km": null
    },
    "moins_cher": {
     "hotel": "Hotel Villa Fontaine Grand Haneda Airport",
     "note10": 8.0,
-    "nuit": 97.0,
-    "total": 388.0,
+    "nuit": 100.0,
+    "total": 400.0,
     "lien": "https://www.tripadvisor.com/Hotel_Review-g1066454-d20063612-Reviews-Hotel_Villa_Fontaine_Grand_Haneda_Airport-Ota_Tokyo_Tokyo_Prefecture_Kanto.html",
     "km": null
    }
@@ -116,8 +116,8 @@
  ],
  "trajets": 396.99,
  "complet": true,
- "total_recommande": 1413.99,
- "total_moins_cher": 1199.99,
+ "total_recommande": 1640.99,
+ "total_moins_cher": 1337.99,
  "vol": {
   "recherche": "Japon mai 2027",
   "arrivee": "NRT",
@@ -126,5 +126,5 @@
   "jour_retour": "2027-05-16",
   "prix_personne": 831.0
  },
- "total_avec_vols": 2861.99
+ "total_avec_vols": 2999.99
 }

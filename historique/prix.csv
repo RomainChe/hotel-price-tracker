@@ -2351,3 +2351,43 @@ date,ville,chk_in,chk_out,hotel_key,hotel,rating,reviews,ota,rate,nights,rooms
 2026-12-18,nrt,2027-05-15,2027-05-16,g298161-d6614524,nine hours Narita Airport,4.0,592,Trip.com,94.0,1,1
 2026-12-18,nrt,2027-05-15,2027-05-16,g298161-d584896,Wakamatsu Honten,4.2,154,Vio.com,148.0,1,1
 2026-12-18,nrt,2027-05-15,2027-05-16,g298161-d307183,Hilton Tokyo Narita Airport hotel,4.0,3141,Hilton,182.0,1,1
+2026-12-19,nrt,2027-05-04,2027-05-05,g298161-d307188,Hotel Nikko Narita,4.1,4488,Booking.com,69.0,1,1
+2026-12-19,nrt,2027-05-04,2027-05-05,g298161-d1484780,Richmond Hotel Narita,4.3,1550,Agoda.com,70.0,1,1
+2026-12-19,nrt,2027-05-04,2027-05-05,g298161-d6614524,nine hours Narita Airport,4.0,592,Trip.com,102.0,1,1
+2026-12-19,nrt,2027-05-04,2027-05-05,g298161-d584896,Wakamatsu Honten,4.2,154,Booking.com,149.0,1,1
+2026-12-19,nrt,2027-05-04,2027-05-05,g298161-d307183,Hilton Tokyo Narita Airport hotel,4.0,3142,Booking.com,272.0,1,1
+2026-12-19,osaka,2027-05-05,2027-05-08,g298566-d13778849,ART HOTEL Osaka Bay Tower,4.0,147,Trip.com,55.0,3,1
+2026-12-19,osaka,2027-05-05,2027-05-08,g298566-d302313,Hotel Nikko Osaka,4.1,2686,Agoda.com,62.0,3,1
+2026-12-19,osaka,2027-05-05,2027-05-08,g298566-d1426655,Hotel Monterey Grasmere Osaka,4.1,2099,Agoda.com,71.0,3,1
+2026-12-19,osaka,2027-05-05,2027-05-08,g298566-d634620,Hotel Universal Port,4.5,2338,Booking.com,84.0,3,1
+2026-12-19,osaka,2027-05-05,2027-05-08,g298566-d7806340,The Park Front Hotel at Universal Studios Japan,4.3,1024,Agoda.com,85.0,3,1
+2026-12-19,osaka,2027-05-05,2027-05-08,g298566-d17338162,Hiyori Hotel Osaka Namba,4.4,116,Agoda.com,89.0,3,1
+2026-12-19,osaka,2027-05-05,2027-05-08,g298566-d17577303,The Lively Osaka Honmachi,4.5,477,Trip.com,98.0,3,1
+2026-12-19,osaka,2027-05-05,2027-05-08,g298566-d678584,Cross Hotel Osaka,4.4,2025,Agoda.com,137.0,3,1
+2026-12-19,osaka,2027-05-05,2027-05-08,g298566-d23985407,Centara Grand Hotel Osaka,4.7,1255,Trip.com,177.0,3,1
+2026-12-19,osaka,2027-05-05,2027-05-08,g298566-d301569,Swissotel Nankai Osaka,4.4,4840,Agoda.com,199.0,3,1
+2026-12-19,kyoto,2027-05-08,2027-05-11,g298564-d2222819,Miyako City Kintetsu Kyoto Station,4.1,893,Trip.com,81.0,3,1
+2026-12-19,kyoto,2027-05-08,2027-05-11,g298564-d16714910,Hotel Vischio Kyoto by Granvia,4.4,256,Agoda.com,105.0,3,1
+2026-12-19,kyoto,2027-05-08,2027-05-11,g298564-d21291794,Hotel Tou Nishinotoin Kyoto,4.7,734,Trip.com,108.0,3,1
+2026-12-19,kyoto,2027-05-08,2027-05-11,g298564-d307683,Rihga Royal Hotel Kyoto,4.0,2206,Trip.com,108.0,3,1
+2026-12-19,kyoto,2027-05-08,2027-05-11,g298564-d12225052,Solaria Nishitetsu Hotel Kyoto Premier Sanjo Kamogawa,4.6,564,Agoda.com,123.0,3,1
+2026-12-19,kyoto,2027-05-08,2027-05-11,g298564-d1071189,Hotel Granvia Kyoto,4.4,3838,Agoda.com,153.0,3,1
+2026-12-19,kyoto,2027-05-08,2027-05-11,g298564-d15194272,Cross Hotel Kyoto,4.7,739,Agoda.com,180.0,3,1
+2026-12-19,kyoto,2027-05-08,2027-05-11,g298564-d20356402,THE GATE HOTEL KYOTO TAKASEGAWA by HULIC,4.6,211,Trip.com,219.0,3,1
+2026-12-19,kyoto,2027-05-08,2027-05-11,g298564-d12257620,HOTEL THE CELESTINE KYOTO GION,4.4,434,Trip.com,228.0,3,1
+2026-12-19,kyoto,2027-05-08,2027-05-11,g298564-d20264752,Ace Hotel Kyoto,4.8,433,Agoda.com,256.0,3,1
+2026-12-19,tokyo,2027-05-11,2027-05-15,g298184-d20063612,Hotel Villa Fontaine Grand Haneda Airport,4.0,290,Trip.com,100.0,4,1
+2026-12-19,tokyo,2027-05-11,2027-05-15,g298184-d10729406,Dormy Inn Premium Tokyo Kodemmacho,4.3,126,Booking.com,133.0,4,1
+2026-12-19,tokyo,2027-05-11,2027-05-15,g298184-d7655515,Dormy Inn Ueno Okachimachi,4.4,213,Booking.com,147.0,4,1
+2026-12-19,tokyo,2027-05-11,2027-05-15,g298184-d320581,Hotel Sunroute Plaza Shinjuku,4.3,5937,Agoda.com,148.0,4,1
+2026-12-19,tokyo,2027-05-11,2027-05-15,g298184-d6987624,Hotel Gracery Shinjuku,4.1,2572,Booking.com,172.0,4,1
+2026-12-19,tokyo,2027-05-11,2027-05-15,g298184-d1082914,Mitsui Garden Hotel Ginza Premier,4.4,1764,Vio.com,221.0,4,1
+2026-12-19,tokyo,2027-05-11,2027-05-15,g298184-d6650764,JR Kyushu Hotel Blossom Shinjuku,4.4,894,Trip.com,255.0,4,1
+2026-12-19,tokyo,2027-05-11,2027-05-15,g298184-d25267575,"HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel",4.4,393,Official Site,284.0,4,1
+2026-12-19,tokyo,2027-05-11,2027-05-15,g298184-d25303368,Hotel Indigo Tokyo Shibuya By IHG,4.5,141,Agoda.com,353.0,4,1
+2026-12-19,tokyo,2027-05-11,2027-05-15,g298184-d300459,ANA InterContinental Tokyo by IHG,4.2,3958,Vio.com,357.0,4,1
+2026-12-19,nrt,2027-05-15,2027-05-16,g298161-d307188,Hotel Nikko Narita,4.1,4488,Booking.com,64.0,1,1
+2026-12-19,nrt,2027-05-15,2027-05-16,g298161-d1484780,Richmond Hotel Narita,4.3,1550,Trip.com,76.0,1,1
+2026-12-19,nrt,2027-05-15,2027-05-16,g298161-d6614524,nine hours Narita Airport,4.0,592,Trip.com,95.0,1,1
+2026-12-19,nrt,2027-05-15,2027-05-16,g298161-d584896,Wakamatsu Honten,4.2,154,Vio.com,148.0,1,1
+2026-12-19,nrt,2027-05-15,2027-05-16,g298161-d307183,Hilton Tokyo Narita Airport hotel,4.0,3142,Booking.com,183.0,1,1
