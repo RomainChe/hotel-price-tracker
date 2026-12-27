@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "devise": "EUR",
  "voyageurs": 2,
  "etapes": [
@@ -11,9 +11,9 @@
    "recommande": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 69.0,
-    "total": 69.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Richmond+Hotel+Narita&checkin=2027-05-04&checkout=2027-05-05&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "nuit": 70.0,
+    "total": 70.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Richmond+Hotel+Narita&checkIn=2027-05-04&checkOut=2027-05-05&adults=2&rooms=1&currencyCode=EUR",
     "km": 6.788147781289532
    },
    "moins_cher": {
@@ -55,8 +55,8 @@
    "recommande": {
     "hotel": "Hotel Tou Nishinotoin Kyoto",
     "note10": 9.4,
-    "nuit": 98.0,
-    "total": 294.0,
+    "nuit": 100.0,
+    "total": 300.0,
     "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d21291794-Reviews-Hotel_Tou_Nishinotoin_Kyoto-Kyoto_Kyoto_Prefecture_Kinki.html",
     "km": null
    },
@@ -77,8 +77,8 @@
    "recommande": {
     "hotel": "Imperial Hotel Tokyo",
     "note10": 9.2,
-    "nuit": 113.0,
-    "total": 452.0,
+    "nuit": 109.0,
+    "total": 436.0,
     "lien": "https://www.tripadvisor.com/Hotel_Review-g1066443-d302435-Reviews-Imperial_Hotel_Tokyo-Chiyoda_Tokyo_Tokyo_Prefecture_Kanto.html",
     "km": null
    },
@@ -99,8 +99,8 @@
    "recommande": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 76.0,
-    "total": 76.0,
+    "nuit": 77.0,
+    "total": 77.0,
     "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d1484780-Reviews-Richmond_Hotel_Narita-Narita_Chiba_Prefecture_Kanto.html",
     "km": 6.788147781289532
    },
@@ -116,7 +116,7 @@
  ],
  "trajets": 396.99,
  "complet": true,
- "total_recommande": 1491.99,
+ "total_recommande": 1483.99,
  "total_moins_cher": 1299.99,
  "vol": {
   "recherche": "Japon mai 2027",
