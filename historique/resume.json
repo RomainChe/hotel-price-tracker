@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "devise": "EUR",
  "voyageurs": 2,
  "etapes": [
@@ -11,17 +11,17 @@
    "recommande": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 72.0,
-    "total": 72.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d1484780-Reviews-Richmond_Hotel_Narita-Narita_Chiba_Prefecture_Kanto.html",
+    "nuit": 70.0,
+    "total": 70.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Richmond+Hotel+Narita&checkIn=2027-05-04&checkOut=2027-05-05&adults=2&rooms=1&currencyCode=EUR",
     "km": 6.788147781289532
    },
    "moins_cher": {
     "hotel": "Hotel Nikko Narita",
     "note10": 8.2,
-    "nuit": 65.0,
-    "total": 65.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d307188-Reviews-Hotel_Nikko_Narita-Narita_Chiba_Prefecture_Kanto.html",
+    "nuit": 68.0,
+    "total": 68.0,
+    "lien": "https://www.booking.com/searchresults.html?ss=Hotel+Nikko+Narita&checkin=2027-05-04&checkout=2027-05-05&group_adults=2&no_rooms=1&selected_currency=EUR",
     "km": 1.8063403051013733
    }
   },
@@ -33,8 +33,8 @@
    "recommande": {
     "hotel": "Hotel Universal Port",
     "note10": 9.0,
-    "nuit": 68.0,
-    "total": 204.0,
+    "nuit": 69.0,
+    "total": 207.0,
     "lien": "https://www.tripadvisor.com/Hotel_Review-g298566-d634620-Reviews-Hotel_Universal_Port-Osaka_Osaka_Prefecture_Kinki.html",
     "km": null
    },
@@ -55,17 +55,17 @@
    "recommande": {
     "hotel": "Hotel Tou Nishinotoin Kyoto",
     "note10": 9.4,
-    "nuit": 99.0,
-    "total": 297.0,
-    "lien": "https://www.booking.com/searchresults.html?ss=Hotel+Tou+Nishinotoin+Kyoto&checkin=2027-05-08&checkout=2027-05-11&group_adults=2&no_rooms=1&selected_currency=EUR",
+    "nuit": 98.0,
+    "total": 294.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Hotel+Tou+Nishinotoin+Kyoto&checkIn=2027-05-08&checkOut=2027-05-11&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
    "moins_cher": {
     "hotel": "Miyako City Kintetsu Kyoto Station",
     "note10": 8.2,
-    "nuit": 77.0,
-    "total": 231.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298564-d2222819-Reviews-Miyako_City_Kintetsu_Kyoto_Station-Kyoto_Kyoto_Prefecture_Kinki.html",
+    "nuit": 76.0,
+    "total": 228.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Miyako+City+Kintetsu+Kyoto+Station&checkIn=2027-05-08&checkOut=2027-05-11&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    }
   },
@@ -75,19 +75,19 @@
    "chk_out": "2027-05-15",
    "nuits": 4,
    "recommande": {
-    "hotel": "Imperial Hotel Tokyo",
-    "note10": 9.2,
-    "nuit": 115.0,
-    "total": 460.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g1066443-d302435-Reviews-Imperial_Hotel_Tokyo-Chiyoda_Tokyo_Tokyo_Prefecture_Kanto.html",
+    "hotel": "Sotetsu Fresa Inn Higashi Shinjuku",
+    "note10": 8.0,
+    "nuit": 116.0,
+    "total": 464.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g1066457-d658576-Reviews-Sotetsu_Fresa_Inn_Higashi_Shinjuku-Shinjuku_Tokyo_Tokyo_Prefecture_Kanto.html",
     "km": null
    },
    "moins_cher": {
-    "hotel": "Via inn Shinjuku",
+    "hotel": "Hotel Villa Fontaine Grand Haneda Airport",
     "note10": 8.0,
-    "nuit": 106.0,
-    "total": 424.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g1066457-d2526946-Reviews-Via_inn_Shinjuku-Shinjuku_Tokyo_Tokyo_Prefecture_Kanto.html",
+    "nuit": 99.0,
+    "total": 396.0,
+    "lien": "https://www.tripadvisor.com/Hotel_Review-g1066454-d20063612-Reviews-Hotel_Villa_Fontaine_Grand_Haneda_Airport-Ota_Tokyo_Tokyo_Prefecture_Kanto.html",
     "km": null
    }
   },
@@ -99,25 +99,25 @@
    "recommande": {
     "hotel": "Richmond Hotel Narita",
     "note10": 8.6,
-    "nuit": 76.0,
-    "total": 76.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d1484780-Reviews-Richmond_Hotel_Narita-Narita_Chiba_Prefecture_Kanto.html",
+    "nuit": 73.0,
+    "total": 73.0,
+    "lien": "https://www.agoda.com/search?textToSearch=Richmond+Hotel+Narita&checkIn=2027-05-15&checkOut=2027-05-16&adults=2&rooms=1&currencyCode=EUR",
     "km": 6.788147781289532
    },
    "moins_cher": {
     "hotel": "Hotel Nikko Narita",
     "note10": 8.2,
-    "nuit": 60.0,
-    "total": 60.0,
-    "lien": "https://www.tripadvisor.com/Hotel_Review-g298161-d307188-Reviews-Hotel_Nikko_Narita-Narita_Chiba_Prefecture_Kanto.html",
+    "nuit": 64.0,
+    "total": 64.0,
+    "lien": "https://www.booking.com/searchresults.html?ss=Hotel+Nikko+Narita&checkin=2027-05-15&checkout=2027-05-16&group_adults=2&no_rooms=1&selected_currency=EUR",
     "km": 1.8063403051013733
    }
   }
  ],
  "trajets": 396.99,
  "complet": true,
- "total_recommande": 1505.99,
- "total_moins_cher": 1320.99,
+ "total_recommande": 1504.99,
+ "total_moins_cher": 1296.99,
  "vol": {
   "recherche": "Japon mai 2027",
   "arrivee": "NRT",
@@ -126,5 +126,5 @@
   "jour_retour": "2027-05-16",
   "prix_personne": 831.0
  },
- "total_avec_vols": 2982.99
+ "total_avec_vols": 2958.99
 }
