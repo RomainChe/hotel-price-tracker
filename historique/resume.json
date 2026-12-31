@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "devise": "EUR",
  "voyageurs": 2,
  "etapes": [
@@ -19,8 +19,8 @@
    "moins_cher": {
     "hotel": "Hotel Nikko Narita",
     "note10": 8.2,
-    "nuit": 68.0,
-    "total": 68.0,
+    "nuit": 69.0,
+    "total": 69.0,
     "lien": "https://www.booking.com/searchresults.html?ss=Hotel+Nikko+Narita&checkin=2027-05-04&checkout=2027-05-05&group_adults=2&no_rooms=1&selected_currency=EUR",
     "km": 1.8063403051013733
    }
@@ -55,8 +55,8 @@
    "recommande": {
     "hotel": "Hotel Tou Nishinotoin Kyoto",
     "note10": 9.4,
-    "nuit": 98.0,
-    "total": 294.0,
+    "nuit": 99.0,
+    "total": 297.0,
     "lien": "https://www.agoda.com/search?textToSearch=Hotel+Tou+Nishinotoin+Kyoto&checkIn=2027-05-08&checkOut=2027-05-11&adults=2&rooms=1&currencyCode=EUR",
     "km": null
    },
@@ -77,16 +77,16 @@
    "recommande": {
     "hotel": "Sotetsu Fresa Inn Higashi Shinjuku",
     "note10": 8.0,
-    "nuit": 116.0,
-    "total": 464.0,
+    "nuit": 117.0,
+    "total": 468.0,
     "lien": "https://www.tripadvisor.com/Hotel_Review-g1066457-d658576-Reviews-Sotetsu_Fresa_Inn_Higashi_Shinjuku-Shinjuku_Tokyo_Tokyo_Prefecture_Kanto.html",
     "km": null
    },
    "moins_cher": {
     "hotel": "Hotel Villa Fontaine Grand Haneda Airport",
     "note10": 8.0,
-    "nuit": 99.0,
-    "total": 396.0,
+    "nuit": 100.0,
+    "total": 400.0,
     "lien": "https://www.tripadvisor.com/Hotel_Review-g1066454-d20063612-Reviews-Hotel_Villa_Fontaine_Grand_Haneda_Airport-Ota_Tokyo_Tokyo_Prefecture_Kanto.html",
     "km": null
    }
@@ -116,8 +116,8 @@
  ],
  "trajets": 396.99,
  "complet": true,
- "total_recommande": 1504.99,
- "total_moins_cher": 1296.99,
+ "total_recommande": 1511.99,
+ "total_moins_cher": 1301.99,
  "vol": {
   "recherche": "Japon mai 2027",
   "arrivee": "NRT",
@@ -126,5 +126,5 @@
   "jour_retour": "2027-05-16",
   "prix_personne": 831.0
  },
- "total_avec_vols": 2958.99
+ "total_avec_vols": 2963.99
 }
